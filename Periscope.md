@@ -1,3 +1,5 @@
+# Como encuadrar entrevistas
+
 Las caras de personas idealmente tienen que permanecer encuadradas en el centro de la pantalla. 
 
 Sino, la cara se corta al reproducir el video dentro de un tweet en una computadora - como ilustran las captura abajo. Si uno no está dispuesto a ignorar a los que usan Twitter en computadora, el encuadre no importa.  
