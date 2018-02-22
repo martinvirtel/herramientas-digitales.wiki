@@ -2,4 +2,13 @@ Es mi preferido - pero sólo se lo recomiendo a los que en algún momento quiere
 
 Sin embargo, si uno está dispuesto a aventurarse a este mundo, la libertad de hacer experimentos (derivados de otros experimentos que se encuentran en GitHub, por ejemplo [estas visualizaciones](https://bl.ocks.org/)). Todos los ejemplos de GitHub son fáciles de modificar y reutilizar.
 
+Los trabajos de mis cursos en Barcelona solemos hacerlos en GitHub, porque es fácil colaborar.
+
+# Ejemplos
+
+  - [Barcelona, ciudad de múltiples caras](https://mper-bcn-ny.github.io/2017-metro/)
+  - [En directo: Graduación del Máster en Periodismo, edición XIX](https://mper-bcn-ny.github.io/2018-graduacion-XIX/)
+
+# Enlaces de intereés
+
 El profesor de periodismo Miguel Paz ha creado un tutorial sobre [Github para Periodistas](https://github.com/craft2es/githubparaperiodistas/blob/master/githubparaperiodistas.md).
