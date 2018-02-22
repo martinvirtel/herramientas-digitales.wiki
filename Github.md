@@ -2,4 +2,4 @@ Es mi preferido - pero sólo se lo recomiendo a los que en algún momento quiere
 
 Sin embargo, si uno está dispuesto a aventurarse a este mundo, la libertad de hacer experimentos (derivados de otros experimentos que se encuentran en GitHub, por ejemplo [estas visualizaciones](https://bl.ocks.org/). Todos los ejemplos de GitHub son fáciles de modificar y reutilizar.
 
-El profesor Miguel Paz ha creadu un tutorial sobre [Github para Periodistas](https://github.com/craft2es/githubparaperiodistas/blob/master/githubparaperiodistas.md)
+El profesor de periodismo Miguel Paz ha creado un tutorial sobre [Github para Periodistas](https://github.com/craft2es/githubparaperiodistas/blob/master/githubparaperiodistas.md).
