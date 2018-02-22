@@ -6,3 +6,6 @@ Esta desventaja se puede convertir en una ventaja si uno quiere aprender a gesti
 
 Para los interesados, el aprendizaje de gestionar sistemas informáticos puede llegar hasta código propio, un  servidor propio y un Wordpress instalado y gestionado a mano. Hay que aprender y trabajar - y puede ser demasiado esfuerzo si el resultad deseado es sólo una página bonita, interesante y accesible. 
 
+## Ejemplos  
+
+  - [Isis recruitment in Turkey](https://turkeyetc.wordpress.com/2014/09/15/isis-recruitment-in-turkey/)
