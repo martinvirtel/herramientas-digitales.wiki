@@ -5,7 +5,7 @@ Herramientas de las que todavía no me animo a tener una opinión:
   - [Atavist](https://atavist.com/) - gratuito, hay que pagar 15$ para usar un logo y una dirección propia. Me gusta el diseño - un ejemplo: [The Photographer Who Captured America’s Dark Side](https://mentalfloss.atavist.com/the-photographer-who-captured-americas-dark-side?atavist-promo-ca3d583)
 
 
-Herramientas de intereés - de las que pienso que no vale la pena investigarlos más:
+Herramientas de interés - de las que opino que no vale la pena investigarlos más:
 
   - [Steller](https://steller.co/) - fotogalerías y textos es muy poco, limitarlo a formato móvil es demasiado, el  diseño que imita el cambio de página en una revista de papel me parece anticuado. Ejemplo: [The destruction of Pharao's Host](https://steller.co/s/7w8rhwhzcfG)
 
