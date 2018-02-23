@@ -9,6 +9,8 @@ Los trabajos de mis cursos en Barcelona solemos hacerlos en GitHub, porque es f�
   - [Barcelona, ciudad de múltiples caras](https://mper-bcn-ny.github.io/2017-metro/)
   - [En directo: Graduación del Máster en Periodismo, edición XIX](https://mper-bcn-ny.github.io/2018-graduacion-XIX/)
 
-# Enlaces de intereés
+# Enlaces de interés
 
-El profesor de periodismo Miguel Paz ha creado un tutorial sobre [Github para Periodistas](https://github.com/craft2es/githubparaperiodistas/blob/master/githubparaperiodistas.md).
+  - Una introducción a los conceptos de Git - el programa que forma la base de GitHub -  para los no técnicos: [Guía de Git para cocineros en general](https://www.comunicacionabierta.net/blog/2017/02/git-comunicadores-sociales/)
+
+  - El profesor de periodismo Miguel Paz ha creado un tutorial sobre [Github para Periodistas](https://github.com/craft2es/githubparaperiodistas/blob/master/githubparaperiodistas.md).
