@@ -2,7 +2,7 @@
 
 Las caras de personas idealmente tienen que permanecer encuadradas en el centro de la pantalla. 
 
-Sino, la cara se corta al reproducir el video dentro de un tweet en una computadora - como ilustran las captura abajo. Si uno no está dispuesto a ignorar a los que usan Twitter en computadora, el encuadre no importa.  
+Sino, la cara se corta al reproducir el video dentro de un tweet en una computadora - como ilustran las capturas abajo. Si uno no está dispuesto a ignorar a los que usan Twitter en computadora, el encuadre no importa.  
 
 ![Encuadre en tweet vs. live](https://user-images.githubusercontent.com/9485782/36393745-2182f4c0-15b1-11e8-919a-41439b989038.png)
 
