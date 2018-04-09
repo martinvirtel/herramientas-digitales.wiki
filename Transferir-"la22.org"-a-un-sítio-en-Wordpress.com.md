@@ -1,6 +1,6 @@
 # 1) Hay que entrar en `wordpress.com` con el usuário del Máster `fotomper2012@gmail.com`.
 
-La nueva edición que después de estos pasos tiene que aparecer bajo "la22.org" ya debe estar creada en esta cuenta. En [esta página](https://github.com/martinvirtel/herramientas-digitales/wiki/Crear-una-nueva-edici%C3%B3n-de-%22La-22%22-en-Wordpress.com) hay instrucciones.
+La nueva edición que después de estos pasos tiene que aparecer bajo `la22.org` ya debe estar creada en esta cuenta. En [esta página](https://github.com/martinvirtel/herramientas-digitales/wiki/Crear-una-nueva-edici%C3%B3n-de-%22La-22%22-en-Wordpress.com) hay instrucciones.
 
 
 ***
