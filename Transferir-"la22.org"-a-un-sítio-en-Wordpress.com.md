@@ -39,7 +39,7 @@ La nueva edición que después de estos pasos tiene que aparecer bajo `la22.org`
 
 ***
 
-# 7) Seleccionar el sítio que deberá quedar con el domínio "la22.org"
+# 7) Seleccionar el sítio que deberá quedar con el domínio `la22.org`
 
 (1) escriber nombre en el buscador (2) seleccionar
 
