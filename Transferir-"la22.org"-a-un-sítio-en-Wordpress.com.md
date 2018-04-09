@@ -2,6 +2,8 @@
 
 La nueva edición que después de estos pasos tiene que aparecer bajo `la22.org` ya debe estar creada en esta cuenta. En [esta página](https://github.com/martinvirtel/herramientas-digitales/wiki/Crear-una-nueva-edici%C3%B3n-de-%22La-22%22-en-Wordpress.com) hay instrucciones.
 
+Hay una versión de estas instrucciones en inglés [en las páginas de wordpress.com](https://en.support.wordpress.com/move-domain/transfer-a-domain-to-another-wordpress-com-account/#transfer-domain-to-another-site-you-own). También funciona - pero hay que saber dónde encontrar el sítio que actualmente lleva el domínio `la22.org`. 
+
 
 ***
  
@@ -56,4 +58,6 @@ La nueva edición que después de estos pasos tiene que aparecer bajo `la22.org`
 # 9) Listo
 
 ... el sítio aparecerá por unas 12 horas bajo las dos direcciones - la anterior que termina en `wordpress.com` y la nuevita `la22.org`.
+
+
 
