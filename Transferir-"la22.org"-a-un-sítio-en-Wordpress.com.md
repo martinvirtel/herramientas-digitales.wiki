@@ -43,7 +43,7 @@ Hay una versión de estas instrucciones en inglés [en las páginas de wordpress
 
 # 7) Seleccionar el sítio que deberá quedar con el domínio `la22.org`
 
-(1) escriber nombre en el buscador (2) seleccionar
+(1) escribir nombre en el buscador y (2) seleccionar
 
 ![](https://user-images.githubusercontent.com/9485782/38524548-3e987f16-3c4f-11e8-85af-403ba3d61d35.png)
 
@@ -57,7 +57,7 @@ Hay una versión de estas instrucciones en inglés [en las páginas de wordpress
 
 # 9) Listo
 
-... el sítio aparecerá por unas 12 horas bajo las dos direcciones - la anterior que termina en `wordpress.com` y la nuevita `la22.org`.
+... el sítio aparecerá por algunas horas bajo las dos direcciones - la anterior que termina en `wordpress.com` y la nuevita `la22.org`.
 
 
 
