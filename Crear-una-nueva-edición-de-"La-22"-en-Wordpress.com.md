@@ -10,7 +10,7 @@
 
 ***
 
-3) Clic en "Agregar sítio nuevo"
+3) Clic en "Añadir sítio nuevo"
 
 ![](https://user-images.githubusercontent.com/9485782/38523248-31cacfae-3c4b-11e8-9617-83bcba9c4935.png)
 
