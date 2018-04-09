@@ -25,9 +25,9 @@ La nueva edición que después de estos pasos tiene que aparecer bajo `la22.org`
 
 ***
 
-# 5) Entrar "la22.org" (1) y clic en "Transferir a wordpress.com"
+# 5) Entrar "la22.org" (1) y clic en "Transferir a wordpress.com" (2)
 
-... sin dejarse espantar por los 18€. Será gratis.
+... sin dejarse espantar por los 18€. Será gratis, al final.
 
 ![](https://user-images.githubusercontent.com/9485782/38524538-3534583c-3c4f-11e8-8ab5-32c85680c139.png)
 
