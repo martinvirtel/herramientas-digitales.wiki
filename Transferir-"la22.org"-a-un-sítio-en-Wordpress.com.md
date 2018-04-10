@@ -55,23 +55,17 @@ Hay una versión de estas instrucciones en inglés [en las páginas de wordpress
 
 ***
 
-# 9)
-
-Ir a la sección "Domínios" del sítio que ha recibido `la22.org`.
+# 9) Ir a la sección "Domínios" del sítio que ha recibido `la22.org`.
 
 ![](https://user-images.githubusercontent.com/9485782/38585922-f5e4769e-3d1b-11e8-80d3-6fbe1e6f43de.png) 
 
 ***
 
-# 10)
-
-Clic en "Cambiar Principal"
+# 10) Clic en "Cambiar Principal"
 
 ![](https://user-images.githubusercontent.com/9485782/38585929-fb925fc0-3d1b-11e8-9b39-251921519440.png)
 
-# 11)
-
-Seleccionar `la22.org` como principal.
+# 11) Seleccionar `la22.org` como principal.
 
 ![](https://user-images.githubusercontent.com/9485782/38585916-f1213372-3d1b-11e8-8e8e-f2373579f453.png)
  
