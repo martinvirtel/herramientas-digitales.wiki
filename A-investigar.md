@@ -4,6 +4,8 @@ Herramientas de las que todavía no me animo a tener una opinión:
 
   - [Atavist](https://atavist.com/) - gratuito, hay que pagar 15$ para usar un logo y una dirección propia. Me gusta el diseño - un ejemplo: [The Photographer Who Captured America’s Dark Side](https://mentalfloss.atavist.com/the-photographer-who-captured-americas-dark-side?atavist-promo-ca3d583)
 
+  - [Wix](https://www.wix.com/explore/websites) - es más para crear páginas de portfolio y no de periodismo. No encontré ningun reportaje, dudo en recomendarlo. A partir de los 4€ / mes quitan limitaciones.
+
 
 Herramientas de interés - de las que opino que no vale la pena investigarlos más:
 
