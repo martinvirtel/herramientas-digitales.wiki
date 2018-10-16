@@ -23,7 +23,7 @@ Por favor, usar "301" o "302" como "Type of redirection".
 
 
 
-_Y por qué no "iframe"?_ No tiene mucho efecto con sitios alojados en `wordpress.com` - si funcionaría, la dirección visible en el navegador no cambia nunca - ni siquiera cuando uno navega por el sitio, haciendo clic en un artículo en la primera página por ejemplo. Feo. 
+_Y por qué no "iframe"?_ No tiene mucho efecto con sitios alojados en `wordpress.com` - si funcionaría, la dirección visible en el navegador no cambiaría nunca - ni siquiera cuando uno navega por el sitio, haciendo clic en un artículo en la primera página por ejemplo. Feo. 
 
 
 
