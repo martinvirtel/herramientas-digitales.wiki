@@ -8,13 +8,13 @@ La configuración se cambia aquí: https://manage.panel247.com/hosting/redirecti
 
 Los datos de acceso los tienen los profesores. En esa página, es posible cambiar cual es la dirección "real" de `la22.org` y `www.la22.org`:
 
-![](https://user-images.githubusercontent.com/9485782/47050578-2fff4b00-d1a1-11e8-8cfa-d6cbe5cf6d78.png)
+![](https://user-images.githubusercontent.com/9485782/47050578-2fff4b00-d1a1-11e8-8cfa-d6cbe5cf6d78.png | width=500)
 
 Por favor, usar "301" o "302" como "type".
-![](https://user-images.githubusercontent.com/9485782/47051068-f9c2cb00-d1a2-11e8-8e66-8eeca0052e12.png)
+![](https://user-images.githubusercontent.com/9485782/47051068-f9c2cb00-d1a2-11e8-8e66-8eeca0052e12.png | width=200)
 
 
-_Y por qué no "iframe"?_ No tiene efecto diferente con `wordpress.com` - y si funcionaría, la dirección visible en elnavegador no cambia nunca - ni siquiera cuando uno navega por el sitio, haciendo clic en un artículo en la primera página por ejemplo
+_Y por qué no "iframe"?_ No tiene mucho efecto con sitios alojados en `wordpress.com` - si funcionaría, la dirección visible en elnavegador no cambia nunca - ni siquiera cuando uno navega por el sitio, haciendo clic en un artículo en la primera página por ejemplo. Feo. 
 
 
 
