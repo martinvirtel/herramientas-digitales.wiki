@@ -12,7 +12,7 @@ Hay que loguearse primero:
 
 Los datos de acceso los tienen los profesores, hay que poner "la22.org" en _Domain_. 
 
-En esa página, es posible cambiar cual es la dirección "real" de `la22.org` y `www.la22.org`:
+En [esa página](https://manage.panel247.com/hosting/redirections/), es posible cambiar cual es la dirección "real" de `la22.org` y `www.la22.org`:
 
 <img src="https://user-images.githubusercontent.com/9485782/47050578-2fff4b00-d1a1-11e8-8cfa-d6cbe5cf6d78.png" width=600>
 
