@@ -16,6 +16,7 @@ Sirve para componer
 ## Ejemplos de reportajes
 
 * [The In-Between](https://spark.adobe.com/page/MNYqymdSuvIzN/) - Why Refugee-operated squats are a viable alternative to squats.
+* [The Journey](https://spark.adobe.com/gallery/gallery-editors-choice/example/journey/) - Caminando por Nepal
 * [Los dardos de la campaña electoral 21 D](https://spark.adobe.com/page/Pach7cVhSlSvq/) - por [@Ronny_Isla](https://twitter.com/Ronny_Isla)
 
 
